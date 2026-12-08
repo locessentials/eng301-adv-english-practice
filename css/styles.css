@@ -1,6 +1,6 @@
 :root {
   --primary: #1a472a;
-  --primary-light: #2d5f3f;
+  --primary-light: #1f6944;
   --accent: #d4af37;
   --text: #2c2c2c;
   --text-light: #5a5a5a;
@@ -36,6 +36,32 @@ h1 { font-size: 2.5rem; margin-bottom: 1rem; }
 h2 { font-size: 1.8rem; margin: 2rem 0 1rem; }
 h3 { font-size: 1.3rem; margin: 1.5rem 0 0.75rem; }
 h4 { font-size: 1.1rem; margin: 1.5rem 0 0.75rem; }
+
+.intro-section {
+  margin-bottom: 0 !important;
+}
+
+.course-cover-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1.5rem; /* Space between the image and the next box */
+  margin-bottom: 1.5rem; /* Space between the image and the next box */
+}
+
+/* LocEssentials image */
+.card {
+  overflow: hidden; /* Ensures the card box wraps cleanly around floated images */
+}
+
+.course-badge-img {
+  float: left;
+  width: 72px;          /* Adjust size to match your visual preference */
+  height: auto;
+  margin-right: 1.25rem;/* Space between the hat and the text */
+  margin-bottom: 0.5rem;
+  margin-top: 0.15rem;
+}
 
 .congrats {
   color:#fdfcf8
@@ -87,7 +113,7 @@ h4 { font-size: 1.1rem; margin: 1.5rem 0 0.75rem; }
 }
 
 .intro-section {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 100%);
   color: white;
   padding: 2.5rem;
   border-radius: 2px;
@@ -180,6 +206,7 @@ h4 { font-size: 1.1rem; margin: 1.5rem 0 0.75rem; }
   transition: all 0.2s;
   border-radius: 2px;
   display: inline-block;
+  margin: 12px;
 }
 
 .btn:hover {
