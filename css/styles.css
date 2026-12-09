@@ -208,7 +208,6 @@ h4 { font-size: 1.1rem; margin: 1.5rem 0 0.75rem; }
   transition: all 0.2s;
   border-radius: 2px;
   display: inline-block;
-  margin: 0;
   white-space: nowrap;
 }
 
@@ -220,6 +219,10 @@ h4 { font-size: 1.1rem; margin: 1.5rem 0 0.75rem; }
 .btn-primary {
   background: var(--primary);
   color: white;
+}
+
+.btn-about {
+  margin: 20px;
 }
 
 .btn-primary:hover {
